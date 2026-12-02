@@ -188,6 +188,9 @@ ninja.data = [{
           section: "News",},{id: "news-i-am-honored-to-join-the-singapore-s-embodied-ai-centre-eaic-as-an-affiliated-principal-investigator-pi",
           title: 'I am honored to join the Singapore’s Embodied AI Centre (EAIC) as an...',
           description: "",
+          section: "News",},{id: "news-three-papers-on-composed-image-retrieval-and-cross-modal-representation-learning-are-accepted-by-aaai-2027-congrats-to-zhonghao-manh-and-all-collaborators",
+          title: 'Three papers on Composed Image Retrieval and Cross-modal Representation Learning are accepted by...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
