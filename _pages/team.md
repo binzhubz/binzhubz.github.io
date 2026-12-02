@@ -57,6 +57,16 @@ profiles:
       <p>Mar 2026 - Present</p>
       <p>Singapore Management University</p>
 
+  - name: Mai Phan Quoc Hung
+    group: current
+    image: team/HungMai.jpg
+    image_circular: false
+    more_info: >
+      <a href="https://mpquochung.github.io/">Mai Phan Quoc Hung</a>
+      <p>Research Engineer</p>
+      <p>Apr 2026 - Present</p>
+      <p>Singapore Management University</p>
+
   - name:  JinYang Wu
     group: current
     image: team/jinyang.png
@@ -106,16 +116,6 @@ profiles:
       <p>Undergraduate Research Student</p>
       <p>Jan 2026 - Present</p>
       <p>Centrale Supélec</p>
-
-  - name: Mai Phan Quoc Hung
-    group: current
-    image: team/HungMai.jpg
-    image_circular: false
-    more_info: >
-      <a href="https://mpquochung.github.io/">Mai Phan Quoc Hung</a>
-      <p>Research Student</p>
-      <p>Apr 2026 - Present</p>
-      <p>National Economics University</p>
 
   - name: Songyu Sun
     group: current

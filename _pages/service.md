@@ -59,6 +59,7 @@ nav_order: 5
     <li>Journal reviewer: 
       <ul>
         <li> IEEE Transactions on Pattern Analysis and Machine Intelligence </li>
+        <li>IEEE Transactions on Image Processing </li>
         <li>IEEE Transactions on Multimedia</li>
         <li>IEEE Transactions on Affective Computing</li>
         <li>IEEE Transactions on Cybernetics</li>
