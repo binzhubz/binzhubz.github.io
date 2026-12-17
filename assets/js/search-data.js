@@ -194,6 +194,9 @@ ninja.data = [{
           section: "News",},{id: "news-three-papers-on-composed-image-retrieval-and-cross-modal-representation-learning-are-accepted-by-aaai-2027-congrats-to-zhonghao-manh-and-all-collaborators",
           title: 'Three papers on Composed Image Retrieval and Cross-modal Representation Learning are accepted by...',
           description: "",
+          section: "News",},{id: "news-i-will-serve-as-area-chair-for-acm-mm-2027-and-icme-2027",
+          title: 'I will serve as Area Chair for ACM MM 2027 and ICME 2027....',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
