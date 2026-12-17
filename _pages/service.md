@@ -26,8 +26,9 @@ nav_order: 5
     <li>Area Chair/Senior Program Committee: 
       <ul>
       <li> IEEE/CVF Computer Vision and Pattern Recognition Conference (CVPR) 2027 </li>
+      <li> ACM International Conference on Multimedia (ACM MM) 2027 </li>
       <li> Annual AAAI Conference on Artificial Intelligence (AAAI) 2027 </li>
-        <li> IEEE International Conference on Multimedia & Expo (ICME) 2026 </li>
+        <li> IEEE International Conference on Multimedia & Expo (ICME) 2027, 2026 </li>
       </ul>
     </li>
 
